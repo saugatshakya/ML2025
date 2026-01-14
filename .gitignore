@@ -53,3 +53,10 @@ build/
 # Large datasets (optional — uncomment if you don't want data in repo)
 # data/
 # uploads/
+cnn_predicting_cat_dog/
+predicting_car_price/
+predicting_car_price-2/
+predicting_car_price-3/
+predicting_digits_using_feed_forward_network/
+project/
+project/app/Food-App/
