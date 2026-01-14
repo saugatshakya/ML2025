@@ -1,0 +1,55 @@
+# Virtual environments
+.env
+env/
+venv/
+.venv/
+**/env/
+**/venv/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Machine learning artifacts and models
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.pkl
+*.joblib
+models/
+model/
+my_implementation/model/
+
+# Experiment tracking
+mlruns/
+
+# Nested git repositories (don't add sub-repo internals)
+**/.git/
+
+# Python packages
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Large datasets (optional — uncomment if you don't want data in repo)
+# data/
+# uploads/
